@@ -1,6 +1,6 @@
 # AI Study Assistant – Task 1
 
-## Project Overview
+## PROJECT OVERVIEW
 
 The AI Study Assistant is an LLM-powered educational application developed using Python and Google's Gemini API.
 
@@ -8,15 +8,15 @@ It helps students understand their study materials by allowing them to upload PD
 
 The application uses structured prompting to generate simple, student-friendly responses based on the uploaded study material.
 
-## Features
+## FEATURES
 
-1. **PDF Upload:** Extracts text from uploaded PDF study materials.
-2. **Question Answering:** Answers students' questions using the uploaded PDF content.
-3. **PDF Summarisation:** Generates summaries containing important definitions, concepts, points, and formulas.
-4. **MCQ Quiz Generation:** Creates multiple-choice questions from the uploaded material.
-5. **Quiz Evaluation:** Checks answers and calculates the student's score and percentage.
+1. PDF Upload: Extracts text from uploaded PDF study materials.
+2. Question Answering: Answers students' questions using the uploaded PDF content.
+3. PDF Summarisation: Generates summaries containing important definitions, concepts, points, and formulas.
+4. MCQ Quiz Generation: Creates multiple-choice questions from the uploaded material.
+5. Quiz Evaluation: Checks answers and calculates the student's score and percentage.
 
-## Technologies Used
+## TECHHNOLOGIES USED
 
 - Python
 - Google Gemini API
@@ -26,7 +26,7 @@ The application uses structured prompting to generate simple, student-friendly r
 - Visual Studio Code
 - Git and GitHub
 
-## Project Structure
+## PROJECT STRUCTURE
 
 ```text
 Megsyra-Task-1-Gemini-API-connection/
@@ -43,7 +43,7 @@ Megsyra-Task-1-Gemini-API-connection/
 
 **Note:** The `.env` file contains the API key and must not be uploaded to GitHub.
 
-## Installation and Setup
+## INSTALLATION AND SETUP
 
 ### 1. Clone the repository
 
@@ -64,10 +64,10 @@ Create a `.env` file inside the `backend` folder.
 Add:
 
 ```env
-GEMINI_API_KEY=your_actual_api_key
+GEMINI_API_KEY=actual_api_key
 ```
 
-Replace the placeholder with your Gemini API key.
+
 
 ### 4. Run the application
 
@@ -77,7 +77,7 @@ From the project root directory, execute:
 python backend/main.py
 ```
 
-## How to Use
+## HOW TO USE
 
 1. Run the application.
 2. Enter the path of your study PDF.
@@ -89,7 +89,7 @@ python backend/main.py
    - Exit
 4. Follow the instructions displayed in the terminal.
 
-## Learning Outcomes
+## LEARNING OUTCOMES
 
 Through this project, I gained practical experience in:
 
@@ -101,13 +101,13 @@ Through this project, I gained practical experience in:
 - Building an interactive command-line application.
 - Using Git and GitHub for version control.
 
-## Internship Task
+## INTERNSHIP TASK
 
-**Task:** T1 – Build an LLM-powered application using Structured Prompting and API Integration.
+Task: T1 – Build an LLM-powered application using Structured Prompting and API Integration.
 
-**Domain:** AI/ML & Generative AI
+Domain: AI/ML & Generative AI
 
-**Organisation:** Megsyra Solutions
+Organisation: Megsyra Solutions
 
 ---
 
